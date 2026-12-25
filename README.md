@@ -6,7 +6,7 @@
 
 *Making code talk to 2-ton machines — and building scalable software systems.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrei%20Iordache-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrei-iordache-649a4b441/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Andrei%20Iordache-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andrei-iordache-dev/)
 [![Location](https://img.shields.io/badge/Location-Spain%20%7C%20Remote%20%26%20Relocation-2EA043?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 [![Languages](https://img.shields.io/badge/Languages-ES%20%7C%20EN%20(C1)%20%7C%20RO-6E40C9?style=for-the-badge)](#)
 
